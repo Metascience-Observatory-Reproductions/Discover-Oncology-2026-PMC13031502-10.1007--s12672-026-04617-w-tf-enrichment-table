@@ -1,0 +1,13 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_t5_r_mt_1,0,"Table 4, row 2, column 2",1.561,1.561,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,1,"Table 4, row 3, column 2",2.129,2.129,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,2,"Table 4, row 4, column 2",1.415,1.415,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,3,"Table 4, row 5, column 2",3.117,3.117,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,4,"Table 4, row 6, column 2",2.231,2.231,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,5,"Table 4, row 7, column 2",1.426,1.426,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,6,"Table 4, row 8, column 2",2.341,2.341,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,7,"Table 4, row 9, column 2",2.517,2.517,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,8,"Table 4, row 10, column 2",2.403,2.403,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,9,"Table 4, row 11, column 2",1.786,1.786,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,10,"Table 4, row 12, column 2",3.058,3.058,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_t5_r_mt_1,11,"Table 4, row 13, column 2",2.273,2.273,0.0005000000005,round,0.00075000000075,1,
