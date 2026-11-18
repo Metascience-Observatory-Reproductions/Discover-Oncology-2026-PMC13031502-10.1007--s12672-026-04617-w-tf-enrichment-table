@@ -11,6 +11,10 @@
 
 Muteb Muyey Daniel, Gradel Holel Andwey. "Targeted therapies reshape extracellular matrix remodeling and microenvironmental regulation in pediatric acute myeloid leukemia". *Discover Oncology* 2026; 17: 491. DOI: [10.1007/s12672-026-04617-w](https://doi.org/10.1007/s12672-026-04617-w). Europe PMC: [PMC13031502](https://europepmc.org/article/PMC/PMC13031502).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 4 lists 12 transcription factors (TFs), four for each of three GEO datasets, with a normalized enrichment score (`NES`) and a false discovery rate (`FDR`). It is transcribed in full in `table4_tf_enrichment.csv`.
@@ -166,7 +170,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding). "This research received no specific grant from any public, commercial, or not-for-profit funding agencies."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
